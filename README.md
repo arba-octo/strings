@@ -1,2 +1,44 @@
-# strings
+# @es-extras/strings
+
 String utilities for JavaScript. Lightweight and zero-dependency.
+
+## Install
+
+```sh
+npm install @es-extras/strings
+```
+
+## Usage
+
+Use `cut` to split a key-value pair at the first `=` and keep the entire value.
+
+```js
+import { cut } from "@es-extras/strings"
+
+const line = "FILTER=city=Paris"
+
+line.split("=", 2) // ["FILTER", "city"]
+cut(line, "=")     // ["FILTER", "city=Paris"]
+```
+
+## API
+
+| Function | Description |
+| --- | --- |
+| [cut](./docs/cut.md) | Splits a string at the first occurrence of a literal separator. |
+
+## TypeScript
+
+The package includes type declarations for TypeScript 5.9.3 and later.
+
+## Compatibility
+
+The package ships as ESM without polyfills.
+
+- **Node.js 22.15.0+** — use `import` or `const { cut } = require("@es-extras/strings")`.
+- **Browser targets** — Chrome and Edge 111+, Firefox 114+, Safari 16.4+, and Safari on iOS 16.4+.
+  Use a bundler or an import map to resolve the package name in a browser.
+
+## License
+
+[MIT](./LICENSE)
