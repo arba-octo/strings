@@ -27,6 +27,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | --- | --- |
 | [cut](./docs/cut.md) | Splits a string at the first occurrence of a literal separator. |
 | [cutLast](./docs/cutLast.md) | Splits a string at the last occurrence of a literal separator. |
+| [lines](./docs/lines.md) | Iterates over the lines of a string without their LF or CRLF endings. |
 
 ## TypeScript
 
