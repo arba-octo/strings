@@ -1,6 +1,6 @@
 {
   "name": "@es-extras/strings",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "String utilities for JavaScript. Lightweight and zero-dependency.",
   "keywords": [
     "string",
