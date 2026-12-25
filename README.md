@@ -28,6 +28,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | [cut](./docs/cut.md) | Splits a string at the first occurrence of a literal separator. |
 | [cutLast](./docs/cutLast.md) | Splits a string at the last occurrence of a literal separator. |
 | [lines](./docs/lines.md) | Iterates over the lines of a string without their LF or CRLF endings. |
+| [splitN](./docs/splitN.md) | Splits a string into a limited number of parts and keeps the remainder in the last part. |
 
 ## TypeScript
 
@@ -38,7 +39,7 @@ The package includes type declarations for TypeScript 5.9.3 and later.
 The package ships as ESM without polyfills.
 
 - **Node.js 22.15.0+** — use `import` or `const { cut } = require("@es-extras/strings")`.
-- **Browser targets** — Chrome and Edge 111+, Firefox 114+, Safari 16.4+, and Safari on iOS 16.4+.
+- **Browser targets** — Chrome and Edge 111+, Firefox 125+, Safari 16.4+, and Safari on iOS 16.4+.
   Use a bundler or an import map to resolve the package name in a browser.
 
 ## License
