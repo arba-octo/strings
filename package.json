@@ -1,15 +1,20 @@
 {
   "name": "@es-extras/strings",
   "version": "0.4.0",
-  "description": "String utilities for JavaScript. Lightweight and zero-dependency.",
+  "description": "Zero-dependency string utilities for JavaScript and TypeScript.",
   "keywords": [
     "string",
     "utilities",
     "cut",
     "split",
     "first",
+    "last",
     "separator",
-    "delimiter"
+    "delimiter",
+    "lines",
+    "iterator",
+    "limit",
+    "splitn"
   ],
   "license": "MIT",
   "repository": {
