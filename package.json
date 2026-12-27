@@ -1,6 +1,6 @@
 {
   "name": "@es-extras/strings",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Zero-dependency string utilities for JavaScript and TypeScript.",
   "keywords": [
     "string",
@@ -14,7 +14,11 @@
     "lines",
     "iterator",
     "limit",
-    "splitn"
+    "splitn",
+    "whitespace",
+    "count",
+    "substring",
+    "occurrences"
   ],
   "license": "MIT",
   "repository": {
