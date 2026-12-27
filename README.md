@@ -32,6 +32,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | [lines](./docs/lines.md) | Returns a line iterator that strips LF and CRLF endings. |
 | [splitN](./docs/splitN.md) | Splits a string into a limited number of parts, keeping the remainder in the last one. |
 | [count](./docs/count.md) | Counts non-overlapping occurrences of a literal substring. |
+| [fields](./docs/fields.md) | Splits a string into non-empty fields separated by whitespace. |
 
 ## TypeScript
 
