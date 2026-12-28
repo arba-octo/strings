@@ -1,7 +1,7 @@
 {
   "name": "@es-extras/strings",
   "version": "0.7.0",
-  "description": "Zero-dependency string utilities for JavaScript and TypeScript. Split once, iterate over lines, count substring occurrences, or remove a suffix.",
+  "description": "Zero-dependency string utilities for JavaScript and TypeScript. Split once, iterate over lines, count substring occurrences, or remove a prefix or suffix.",
   "keywords": [
     "string",
     "utilities",
@@ -20,7 +20,9 @@
     "substring",
     "occurrences",
     "once",
-    "newline"
+    "newline",
+    "prefix",
+    "suffix"
   ],
   "license": "MIT",
   "repository": {
