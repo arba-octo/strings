@@ -2,7 +2,7 @@
 
 Zero-dependency string utilities for JavaScript and TypeScript.
 
-Split strings without losing the remainder, or iterate over lines on demand.
+Split a string once and keep the rest, or read text one line at a time.
 
 ## Install
 
@@ -33,6 +33,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | [splitN](./docs/splitN.md) | Splits a string into a limited number of parts, keeping the remainder in the last one. |
 | [count](./docs/count.md) | Counts non-overlapping occurrences of a literal substring. |
 | [fields](./docs/fields.md) | Splits a string into non-empty fields separated by whitespace. |
+| [trimSuffix](./docs/trimSuffix.md) | Removes one occurrence of a literal suffix from the end of a string. |
 
 ## TypeScript
 
