@@ -35,6 +35,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | [fields](./docs/fields.md) | Splits a string into non-empty fields separated by whitespace. |
 | [trimSuffix](./docs/trimSuffix.md) | Removes one occurrence of a literal suffix from the end of a string. |
 | [trimPrefix](./docs/trimPrefix.md) | Removes one occurrence of a literal prefix from the start of a string. |
+| [createReplacer](./docs/createReplacer.md) | Creates a reusable function that replaces multiple literal strings without reprocessing inserted text. |
 
 ## TypeScript
 
