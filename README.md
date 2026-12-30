@@ -29,6 +29,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | --- | --- |
 | [cut](./docs/cut.md) | Splits a string at the first occurrence of a literal separator. |
 | [cutLast](./docs/cutLast.md) | Splits a string at the last occurrence of a literal separator. |
+| [cutPrefix](./docs/cutPrefix.md) | Returns the text after a literal prefix or `undefined` if the prefix is missing. |
 | [lines](./docs/lines.md) | Returns a line iterator that strips LF and CRLF endings. |
 | [splitN](./docs/splitN.md) | Splits a string into a limited number of parts, keeping the remainder in the last one. |
 | [count](./docs/count.md) | Counts non-overlapping occurrences of a literal substring. |
