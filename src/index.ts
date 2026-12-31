@@ -1,6 +1,7 @@
 export { cut } from "./cut.js"
 export { cutLast } from "./cutLast.js"
 export { cutPrefix } from "./cutPrefix.js"
+export { cutSuffix } from "./cutSuffix.js"
 export { lines } from "./lines.js"
 export { splitN } from "./splitN.js"
 export { count } from "./count.js"

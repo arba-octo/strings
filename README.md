@@ -12,7 +12,9 @@ npm install @es-extras/strings
 
 ## Usage
 
-Use `cut` to split a key-value pair at the first `=` and keep the entire value.
+### Split a key-value pair
+
+`cut` splits at the first `=` and keeps the full value.
 
 ```js
 import { cut } from "@es-extras/strings"
@@ -23,6 +25,43 @@ line.split("=", 2) // ["FILTER", "city"]
 cut(line, "=")     // ["FILTER", "city=Paris"]
 ```
 
+### Extract icon names from a file list
+
+`lines` reads one path at a time. Use `cutSuffix` to select files ending in `.svg`
+and `trimPrefix` to remove `icons/` when present.
+
+```js
+import { cutSuffix, lines, trimPrefix } from "@es-extras/strings"
+
+const files = `icons/search.svg
+icons/search.svg.bak
+logo.svg`
+
+for (const path of lines(files)) {
+  const name = cutSuffix(path, ".svg")
+
+  if (name !== undefined) {
+    console.log(trimPrefix(name, "icons/"))
+  }
+}
+
+// search
+// logo
+```
+
+### Parse tags from user input
+
+`fields` splits the input on whitespace. `trimPrefix` removes a leading `#` if present.
+
+```js
+import { fields, trimPrefix } from "@es-extras/strings"
+
+const input = "  #react   typescript\n#css  "
+const tags = fields(input).map(tag => trimPrefix(tag, "#"))
+
+// ["react", "typescript", "css"]
+```
+
 ## API
 
 | Function | Description |
@@ -30,6 +69,7 @@ cut(line, "=")     // ["FILTER", "city=Paris"]
 | [cut](./docs/cut.md) | Splits a string at the first occurrence of a literal separator. |
 | [cutLast](./docs/cutLast.md) | Splits a string at the last occurrence of a literal separator. |
 | [cutPrefix](./docs/cutPrefix.md) | Returns the text after a literal prefix or `undefined` if the prefix is missing. |
+| [cutSuffix](./docs/cutSuffix.md) | Returns the text before a literal suffix or `undefined` if the suffix is missing. |
 | [lines](./docs/lines.md) | Returns a line iterator that strips LF and CRLF endings. |
 | [splitN](./docs/splitN.md) | Splits a string into a limited number of parts, keeping the remainder in the last one. |
 | [count](./docs/count.md) | Counts non-overlapping occurrences of a literal substring. |
