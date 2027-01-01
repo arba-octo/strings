@@ -74,6 +74,7 @@ const tags = fields(input).map(tag => trimPrefix(tag, "#"))
 | [splitN](./docs/splitN.md) | Splits a string into a limited number of parts, keeping the remainder in the last one. |
 | [count](./docs/count.md) | Counts non-overlapping occurrences of a literal substring. |
 | [fields](./docs/fields.md) | Splits a string into non-empty fields separated by whitespace. |
+| [trim](./docs/trim.md) | Removes all characters in a given set from both ends of a string. |
 | [trimSuffix](./docs/trimSuffix.md) | Removes one occurrence of a literal suffix from the end of a string. |
 | [trimPrefix](./docs/trimPrefix.md) | Removes one occurrence of a literal prefix from the start of a string. |
 | [createReplacer](./docs/createReplacer.md) | Creates a reusable function that replaces multiple literal strings without reprocessing inserted text. |
